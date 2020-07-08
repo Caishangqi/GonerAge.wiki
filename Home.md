@@ -7,4 +7,4 @@
 
 > ### 落魄年代教程
 
- ▣ 如何开局
+ ▣ [如何开局](https://github.com/Caishangqi/GonerAge-IVworld/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%B1%80)
