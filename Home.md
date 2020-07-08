@@ -1,4 +1,4 @@
-## 欢迎来到 GonerAge 落魄年代 Wiki百科
+## 欢迎来到 GonerAge 落魄年代 百科  ![终端](https://s1.ax1x.com/2020/07/09/UeeTgO.png)
 
 > ### 在进入服务器之前的百科 
 
