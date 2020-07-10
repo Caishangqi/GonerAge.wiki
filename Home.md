@@ -9,4 +9,6 @@
 
  ▣ [如何开局](https://github.com/Caishangqi/GonerAge-IVworld/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%B1%80)
  
- ▣ [余烬教程](https://github.com/Caishangqi/GonerAge-IVworld/wiki/余烬：复燃)
+ ▣ [余烬教程](https://github.com/Caishangqi/GonerAge-IVworld/wiki/余烬：复燃)  
+
+ ▣ [进阶自动化](https://github.com/Caishangqi/GonerAge-IVworld/wiki/%E8%BF%9B%E9%98%B6%E8%87%AA%E5%8A%A8%E5%8C%96)
