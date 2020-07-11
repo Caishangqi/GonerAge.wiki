@@ -1,6 +1,6 @@
 ## 欢迎来到 GonerAge 落魄年代 百科  ![终端](https://s1.ax1x.com/2020/07/09/UeeTgO.png)
 
-> ### 在进入服务器之前的百科 
+> ### 在进入服务器之前的事项  
 
   ▣ [开始之前](https://github.com/Caishangqi/GonerAge-IVworld/wiki/%E5%BC%80%E5%A7%8B%E4%B9%8B%E5%89%8D-%E2%9A%99)  
 
